@@ -1,0 +1,3 @@
+SUPABASE_URL=https://jseoeoskvhykwpnbykoz.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=sb_publishable_3B854WmUS16tF5nvcLkfEQ_zSNDIj4m
+PORT=3000
